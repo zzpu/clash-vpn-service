@@ -1,5 +1,21 @@
 name: clash_vpn_service
-version: 1.0.0
+version: 0.1.0
+description: A comprehensive library for managing VPN connections using Clash
+
+homepage: https://github.com/zzpu/clash-vpn-service
+repository: https://github.com/zzpu/clash-vpn-service
+issue_tracker: https://github.com/zzpu/clash-vpn-service/issues
 
 environment:
-  sdk: '>=2.14.0 <3.0.0'
+  sdk: '>=2.12.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.0
+dio: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  pedantic: ^1.11.0
